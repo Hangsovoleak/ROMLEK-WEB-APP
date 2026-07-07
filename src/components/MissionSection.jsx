@@ -2,11 +2,11 @@ function MissionSection() {
   return (
     <section className="max-w-5xl mx-auto px-6 py-8">
       <h2
-        className="font-bold text-[#1E2A47] mb-6 text-start"
+        className="font-bold mb-6 text-start"
         style={{
+          color: "var(--text-h)",
           fontFamily: "'Noto Serif Khmer', 'Khmer OS Battambang', serif",
           fontSize: "clamp(2rem, 5vw, 3rem)",
-          textShadow: "0 2px 10px rgba(0,0,0,0.45)",
         }}
       >
         បេសកកម្ម
@@ -14,8 +14,9 @@ function MissionSection() {
 
       <div className="grid md:grid-cols-2 gap-10">
         <p
-          className="text-gray-600 leading-loose text-justify"
+          className="leading-loose text-justify"
           style={{
+            color: "var(--text)",
             fontFamily: "'Noto Serif Khmer', 'Khmer OS Battambang', serif",
           }}
         >
@@ -25,8 +26,9 @@ function MissionSection() {
         </p>
 
         <p
-          className="text-gray-600 leading-loose text-justify"
+          className="leading-loose text-justify"
           style={{
+            color: "var(--text)",
             fontFamily: "'Noto Serif Khmer', 'Khmer OS Battambang', serif",
           }}
         >

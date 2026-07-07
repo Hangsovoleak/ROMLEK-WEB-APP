@@ -18,37 +18,55 @@ const objectives = [
 
 function ObjectiveCard() {
   return (
-    <section className="bg-[#1E2A47] py-16">
-      <div className="max-w-5xl mx-auto px-6">
+    <section className="bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950 py-20">
+      <div className="max-w-6xl mx-auto px-6">
         <h2
-          className="font-bold text-white text-center mb-10"
+          className="text-center font-bold text-white mb-14"
           style={{
-            fontFamily: "'Noto Serif Khmer', 'Khmer OS Battambang', serif",
-            fontSize: "clamp(2rem, 5vw, 3rem)",
-            textShadow: "0 2px 10px rgba(0,0,0,0.45)",
+            fontFamily:
+              "'Noto Serif Khmer', 'Khmer OS Battambang', serif",
+            fontSize: "clamp(2rem,5vw,3rem)",
+            textShadow: "0 0 20px rgba(96,165,250,.35)",
           }}
         >
           វត្ថុបំណង
         </h2>
 
-        <div className="grid md:grid-cols-3 gap-6">
+        <div className="grid gap-8 md:grid-cols-3">
           {objectives.map((item) => (
             <div
               key={item.title}
-              className="bg-white rounded-lg overflow-hidden shadow-lg"
+              className="
+                group
+                rounded-2xl
+                border border-slate-700/60
+                bg-slate-900/80
+                backdrop-blur-md
+                shadow-2xl
+                overflow-hidden
+                transition-all
+                duration-300
+                hover:-translate-y-2
+                hover:border-blue-500/60
+                hover:shadow-blue-500/20
+              "
             >
-              <h3
-                className="text-[#1E2A47] text-lg font-bold text-center py-4"
-                style={{
-                  fontFamily:
-                    "'Noto Serif Khmer', 'Khmer OS Battambang', serif",
-                }}
-              >
-                {item.title}
-              </h3>
+              {/* Header */}
+              <div className="bg-gradient-to-r from-blue-700 to-indigo-700 py-5">
+                <h3
+                  className="text-center text-xl font-bold text-white"
+                  style={{
+                    fontFamily:
+                      "'Noto Serif Khmer', 'Khmer OS Battambang', serif",
+                  }}
+                >
+                  {item.title}
+                </h3>
+              </div>
 
+              {/* Body */}
               <div
-                className="bg-[#1E2A47] text-gray-200 text-sm leading-loose text-center px-5 py-6"
+                className="px-6 py-8 text-center text-slate-300 leading-loose"
                 style={{
                   fontFamily:
                     "'Noto Serif Khmer', 'Khmer OS Battambang', serif",
@@ -56,6 +74,9 @@ function ObjectiveCard() {
               >
                 {item.description}
               </div>
+
+              {/* Bottom Accent */}
+              <div className="h-1 w-0 bg-gradient-to-r from-cyan-400 to-blue-500 transition-all duration-300 group-hover:w-full" />
             </div>
           ))}
         </div>
