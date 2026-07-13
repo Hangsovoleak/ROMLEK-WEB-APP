@@ -39,7 +39,7 @@ export default function SignUpForm() {
               value={firstName}
               onChange={(e) => setFirstName(e.target.value)}
               placeholder="បញ្ចូលនាមឈ្មោះ"
-              className="w-full rounded-full border px-4 py-2.5 text-sm text-slate-700 placeholder-slate-400 outline-none focus:ring-2 focus:ring-blue-400"
+              className="w-full rounded-full border px-4 py-2.5 text-sm text-slate-700 placeholder-slate-400 outline-none "
               required
             />
           </div>
@@ -53,7 +53,7 @@ export default function SignUpForm() {
               value={lastName}
               onChange={(e) => setLastName(e.target.value)}
               placeholder="បញ្ចូលនាមត្រកូល"
-              className="w-full rounded-full border border-slate-200 px-4 py-2.5 text-sm text-slate-700 placeholder-slate-400 outline-none focus:border-indigo-400 focus:ring-2 focus:ring-indigo-100"
+              className="w-full rounded-full border border-slate-200 px-4 py-2.5 text-sm text-slate-700 placeholder-slate-400 outline-none "
               required
             />
           </div>
@@ -67,7 +67,7 @@ export default function SignUpForm() {
               value={phone}
               onChange={(e) => setPhone(e.target.value)}
               placeholder="បញ្ចូលលេខទូរសព្ទ"
-              className="w-full rounded-full border border-slate-200 px-4 py-2.5 text-sm text-slate-700 placeholder-slate-400 outline-none focus:border-indigo-400 focus:ring-2 focus:ring-indigo-100"
+              className="w-full rounded-full border border-slate-200 px-4 py-2.5 text-sm text-slate-700 placeholder-slate-400 outline-none "
               required
             />
           </div>
@@ -81,7 +81,7 @@ export default function SignUpForm() {
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               placeholder="បញ្ចូលអ៊ីមែល"
-              className="w-full rounded-full border border-slate-200 px-4 py-2.5 text-sm text-slate-700 placeholder-slate-400 outline-none focus:border-indigo-400 focus:ring-2 focus:ring-indigo-100"
+              className="w-full rounded-full border border-slate-200 px-4 py-2.5 text-sm text-slate-700 placeholder-slate-400 outline-none"
               required
             />
           </div>
@@ -95,7 +95,7 @@ export default function SignUpForm() {
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               placeholder="បញ្ចូលលេខសម្ងាត់"
-              className="w-full rounded-full border border-slate-200 px-4 py-2.5 text-sm text-slate-700 placeholder-slate-400 outline-none focus:border-indigo-400 focus:ring-2 focus:ring-indigo-100"
+              className="w-full rounded-full border border-slate-200 px-4 py-2.5 text-sm text-slate-700 placeholder-slate-400 outline-none "
               required
             />
           </div>
@@ -109,7 +109,7 @@ export default function SignUpForm() {
               value={confirmPassword}
               onChange={(e) => setConfirmPassword(e.target.value)}
               placeholder="ផ្ទៀងផ្ទាត់លេខសម្ងាត់របស់អ្នក"
-              className="w-full rounded-full border border-slate-200 px-4 py-2.5 text-sm text-slate-700 placeholder-slate-400 outline-none focus:border-indigo-400 focus:ring-2 focus:ring-indigo-100"
+              className="w-full rounded-full border border-slate-200 px-4 py-2.5 text-sm text-slate-700 placeholder-slate-400 outline-none "
               required
             />
           </div>
