@@ -1,45 +1,59 @@
-@import url('https://fonts.bunny.net/css?family=kuntumruy-pro:400,700');
+@import url("https://fonts.bunny.net/css?family=kuntumruy-pro:400,700");
 
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 :root {
-  --space-dark: #001F3F;      
-  --space-midnight: #008C8C;  
-  --space-cyan: #00BFFF;      
-  --space-purple: #5B58EB;    
-  --space-violet: #BB63FF;   
+  --space-dark: #001f3f;
+  --space-midnight: #008c8c;
+  --space-cyan: #00bfff;
+  --space-purple: #5b58eb;
+  --space-violet: #bb63ff;
 
---bg: radial-gradient(circle at 15% 15%, rgba(0, 191, 255, 0.25) 0%, transparent 55%),
-        radial-gradient(circle at 85% 85%, rgba(187, 99, 255, 0.2) 0%, transparent 60%),
-        radial-gradient(circle at 50% 50%, rgba(0, 140, 140, 0.1) 0%, transparent 65%),
-        linear-gradient(135deg, #e6f4f8 0%, #cce7f0 100%);
+  --bg:
+    radial-gradient(
+      circle at 15% 15%,
+      rgba(0, 191, 255, 0.25) 0%,
+      transparent 55%
+    ),
+    radial-gradient(
+      circle at 85% 85%,
+      rgba(187, 99, 255, 0.2) 0%,
+      transparent 60%
+    ),
+    radial-gradient(
+      circle at 50% 50%,
+      rgba(0, 140, 140, 0.1) 0%,
+      transparent 65%
+    ),
+    linear-gradient(135deg, #e6f4f8 0%, #cce7f0 100%);
 
   --border: rgba(17, 44, 113, 0.15);
-  
-  --text: #0A2353;           
-  --text-h: #112C71;            
-  --text-muted: #475569;         
-  
-  --accent: #5B58EB;             
-  --accent-secondary: #BB63FF;   
-  --accent-bg: rgba(91, 88, 235, 0.1);     
-  --accent-border: rgba(91, 88, 235, 0.3); 
-  
-  --code-bg: rgba(255, 255, 255, 0.4);        
-  --social-bg: rgba(255, 255, 255, 0.6);
-  --shadow: rgba(10, 35, 83, 0.1) 0px 12px 32px, rgba(91, 88, 235, 0.05) 0px 4px 12px;
 
-  --card-bg: #0A2353;        
-  --card-text: #cbd5e1;      
-  --card-text-h: #ffffff;    
-  --card-border: #112C71;
+  --text: #0a2353;
+  --text-h: #112c71;
+  --text-muted: #475569;
+
+  --accent: #5b58eb;
+  --accent-secondary: #bb63ff;
+  --accent-bg: rgba(91, 88, 235, 0.1);
+  --accent-border: rgba(91, 88, 235, 0.3);
+
+  --code-bg: rgba(255, 255, 255, 0.4);
+  --social-bg: rgba(255, 255, 255, 0.6);
+  --shadow:
+    rgba(10, 35, 83, 0.1) 0px 12px 32px, rgba(91, 88, 235, 0.05) 0px 4px 12px;
+
+  --card-bg: #0a2353;
+  --card-text: #cbd5e1;
+  --card-text-h: #ffffff;
+  --card-border: #112c71;
   --card-text-muted: #94a3b8;
   --card-blur: none;
 
-  --sans: 'Kuntumruy Pro', system-ui, 'Segoe UI', Roboto, sans-serif;
-  --heading: 'Kuntumruy Pro', system-ui, 'Segoe UI', Roboto, sans-serif;
+  --sans: "Kuntumruy Pro", system-ui, "Segoe UI", Roboto, sans-serif;
+  --heading: "Kuntumruy Pro", system-ui, "Segoe UI", Roboto, sans-serif;
   --mono: ui-monospace, Consolas, monospace;
 
   font: 18px/150% var(--sans);
@@ -60,31 +74,39 @@
 html.dark,
 html.dark body,
 html.dark #root {
-  --bg: radial-gradient(circle at 15% 15%, rgba(86, 225, 233, 0.45) 0%, transparent 55%),
-        radial-gradient(circle at 85% 85%, rgba(187, 99, 255, 0.5) 0%, transparent 60%),
-        radial-gradient(circle at 50% 50%, #5b58eb59 0%, transparent 65%),
-        #051330; 
-             
-  --border: rgba(86, 225, 233, 0.25); 
-  
-  --text: #f1f5f9;               
-  --text-h: #ffffff;             
-  --text-muted: #cbd5e1;         
-  
-  --accent: #00F0FF;             
-  --accent-secondary: #D946EF;   
+  --bg:
+    radial-gradient(
+      circle at 15% 15%,
+      rgba(86, 225, 233, 0.45) 0%,
+      transparent 55%
+    ),
+    radial-gradient(
+      circle at 85% 85%,
+      rgba(187, 99, 255, 0.5) 0%,
+      transparent 60%
+    ),
+    radial-gradient(circle at 50% 50%, #5b58eb59 0%, transparent 65%), #051330;
+
+  --border: rgba(86, 225, 233, 0.25);
+
+  --text: #f1f5f9;
+  --text-h: #ffffff;
+  --text-muted: #cbd5e1;
+
+  --accent: #00f0ff;
+  --accent-secondary: #d946ef;
   --accent-bg: rgba(0, 240, 255, 0.2);
   --accent-border: rgba(0, 240, 255, 0.5);
-  
-  --code-bg: rgba(17, 44, 113, 0.8);        
-  --social-bg: rgba(255, 255, 255, 0.1);
-  --shadow: rgba(0, 0, 0, 0.6) 0px 24px 48px -12px, 
-            rgba(0, 240, 255, 0.2) 0px 4px 30px,
-            rgba(217, 70, 239, 0.15) 0px -4px 30px;
 
-  --card-bg: #ffffff;        
-  --card-text: #0f172a;      
-  --card-text-h: #0A2353;    
+  --code-bg: rgba(17, 44, 113, 0.8);
+  --social-bg: rgba(255, 255, 255, 0.1);
+  --shadow:
+    rgba(0, 0, 0, 0.6) 0px 24px 48px -12px, rgba(0, 240, 255, 0.2) 0px 4px 30px,
+    rgba(217, 70, 239, 0.15) 0px -4px 30px;
+
+  --card-bg: #ffffff;
+  --card-text: #0f172a;
+  --card-text-h: #0a2353;
   --card-border: #ffffff;
   --card-text-muted: #475569;
   --card-blur: none;
@@ -110,14 +132,16 @@ body {
   background: transparent;
 }
 
-.card-reversed, 
+.card-reversed,
 [style*="--card-bg"] {
   background: var(--card-bg) !important;
   border: 1px solid var(--card-border) !important;
   color: var(--card-text) !important;
   border-radius: 20px;
   box-shadow: var(--shadow);
-  transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.25s ease;
+  transition:
+    transform 0.25s cubic-bezier(0.4, 0, 0.2, 1),
+    box-shadow 0.25s ease;
 }
 
 .card-reversed:not(html.dark .card-reversed),
@@ -136,68 +160,92 @@ body {
 
 html.dark .card-reversed,
 html.dark [style*="--card-bg"] {
-  background: linear-gradient(135deg, rgba(86, 225, 233, 0.08), rgba(187, 99, 255, 0.08)) !important;
+  background: linear-gradient(
+    135deg,
+    rgba(86, 225, 233, 0.08),
+    rgba(187, 99, 255, 0.08)
+  ) !important;
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
   border: 1px solid rgba(0, 240, 255, 0.3) !important;
   color: #f1f5f9 !important;
 }
 
-.card-reversed:hover, 
+.card-reversed:hover,
 [style*="--card-bg"]:hover {
   transform: translateY(-5px);
 }
 
-html:not(.dark) .card-reversed:hover, 
+html:not(.dark) .card-reversed:hover,
 html:not(.dark) [style*="--card-bg"]:hover {
   box-shadow: rgba(10, 35, 83, 0.15) 0px 20px 35px;
 }
 
-html.dark .card-reversed:hover, 
+html.dark .card-reversed:hover,
 html.dark [style*="--card-bg"]:hover {
-  box-shadow: rgba(0, 240, 255, 0.35) 0px 15px 35px, 
-              rgba(217, 70, 239, 0.25) 0px 5px 25px;
+  box-shadow:
+    rgba(0, 240, 255, 0.35) 0px 15px 35px,
+    rgba(217, 70, 239, 0.25) 0px 5px 25px;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: var(--heading);
-  font-weight: 700; 
+  font-weight: 700;
   color: inherit;
   --text-heading-color: var(--text-h);
   color: var(--text-heading-color);
   margin: 0;
 }
 
-.card-reversed h1, .card-reversed h2, .card-reversed h3,
-[style*="--card-bg"] h1, [style*="--card-bg"] h2, [style*="--card-bg"] h3 {
+.card-reversed h1,
+.card-reversed h2,
+.card-reversed h3,
+[style*="--card-bg"] h1,
+[style*="--card-bg"] h2,
+[style*="--card-bg"] h3 {
   color: var(--text-h) !important;
 }
 
-html.dark .card-reversed h1, html.dark .card-reversed h2, html.dark .dark .card-reversed h3,
-html.dark [style*="--card-bg"] h1, html.dark [style*="--card-bg"] h2, html.dark [style*="--card-bg"] h3 {
+html.dark .card-reversed h1,
+html.dark .card-reversed h2,
+html.dark .dark .card-reversed h3,
+html.dark [style*="--card-bg"] h1,
+html.dark [style*="--card-bg"] h2,
+html.dark [style*="--card-bg"] h3 {
   color: #ffffff !important;
 }
 
-.card-reversed .text-muted, [style*="--card-bg"] .text-muted {
+.card-reversed .text-muted,
+[style*="--card-bg"] .text-muted {
   color: var(--text-muted) !important;
 }
 
 h1 {
-  font-size: 48px; 
+  font-size: 48px;
   line-height: 125%;
   letter-spacing: -1.2px;
   margin-bottom: 24px;
   background: linear-gradient(135deg, var(--text-h) 30%, var(--accent) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-  
+
   @media (max-width: 1024px) {
     font-size: 32px;
   }
 }
 
 html.dark h1 {
-  background: linear-gradient(135deg, #ffffff 15%, var(--accent) 60%, var(--accent-secondary) 100%);
+  background: linear-gradient(
+    135deg,
+    #ffffff 15%,
+    var(--accent) 60%,
+    var(--accent-secondary) 100%
+  );
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -214,7 +262,7 @@ h2 {
 
 p {
   margin: 0;
-  line-height: 160%; 
+  line-height: 160%;
 }
 
 .text-muted {
@@ -226,7 +274,7 @@ code,
   font-family: var(--mono);
   display: inline-flex;
   border-radius: 6px;
-  color: var(--accent); 
+  color: var(--accent);
   font-weight: 600;
 }
 
@@ -235,4 +283,86 @@ code {
   padding: 3px 8px;
   background: var(--code-bg);
   border: 1px solid var(--border);
+}
+
+.romleak-home {
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background: #ffffff;
+  color: #17214d;
+  text-align: left;
+  font-family: var(--sans);
+  color-scheme: light;
+}
+
+/*
+  Reset the global heading styles only inside the homepage.
+  Tailwind classes in Home.jsx will control the sizes.
+*/
+.romleak-home h1,
+.romleak-home h2,
+.romleak-home h3,
+.romleak-home h4,
+.romleak-home h5,
+.romleak-home h6 {
+  margin: 0;
+  color: inherit;
+  font-family: var(--heading);
+  font-size: inherit;
+  line-height: inherit;
+  letter-spacing: inherit;
+  background: none;
+  -webkit-background-clip: initial;
+  background-clip: initial;
+  -webkit-text-fill-color: currentColor;
+}
+
+/* Prevent the global paragraph style from causing unexpected spacing */
+.romleak-home p {
+  margin: 0;
+}
+
+/* Keep images responsive */
+.romleak-home img {
+  display: block;
+  max-width: 100%;
+}
+
+/* Form elements should use your Kuntumruy font */
+.romleak-home button,
+.romleak-home input,
+.romleak-home textarea,
+.romleak-home select {
+  font: inherit;
+}
+
+/* Prevent dark mode heading gradients from affecting this design */
+html.dark .romleak-home h1,
+html.dark .romleak-home h2,
+html.dark .romleak-home h3,
+html.dark .romleak-home h4,
+html.dark .romleak-home h5,
+html.dark .romleak-home h6 {
+  background: none;
+  color: inherit;
+  -webkit-background-clip: initial;
+  background-clip: initial;
+  -webkit-text-fill-color: currentColor;
+}
+
+/*
+  Your reference design is light.
+  These rules keep this page visually consistent even when the app is dark.
+*/
+html.dark .romleak-home {
+  background: #ffffff;
+  color: #17214d;
+}
+
+/* Better Khmer rendering */
+.romleak-home .khmer-text {
+  font-family: "Kuntumruy Pro", system-ui, sans-serif;
+  line-height: 1.7;
+  word-break: keep-all;
 }

@@ -4,7 +4,7 @@ import { CircleUser, Menu } from 'lucide-react';
 import DarkMode from './DarkMode';
 import { Link } from 'react-router-dom';
 
-function Navbar() {
+export default function Navbar() {
     const [isOpen, setIsOpen] = useState(false);
     
     // Track the sliding indicator positions dynamically
@@ -14,7 +14,7 @@ function Navbar() {
     const closeMenu = () => setIsOpen(false);
 
     const navItems = [
-        { to: "/about", label: "ទំព័រដើម" },
+        { to: "/", label: "ទំព័រដើម" },
         { to: "/products", label: "សម្ភារៈ" },
         { to: "/events", label: "ទំនាក់ទំនង" },
         { to: "/contents", label: "អំពី រំលែក" }
@@ -161,5 +161,3 @@ function Navbar() {
         </div>
     );
 }
-
-export default Navbar;
