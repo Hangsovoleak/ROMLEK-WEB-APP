@@ -40,8 +40,8 @@ function Navbar() {
 
     // --- Dynamic Navigation Design Classes Matched to Your Specific Matrix ---
     const navContainerStyle = `
-        w-full backdrop-blur-xl transition-all duration-300 border-b
-        bg-white/45 border-[var(--border)] shadow-[var(--shadow)]
+        w-full backdrop-blur-xl transition-all duration-300 border-b 
+        bg-white/15 border-[var(--border)] shadow-[var(--shadow)]
         dark:bg-[linear-gradient(135deg,rgba(86,225,233,0.04),rgba(187,99,255,0.04))]
     `;
 
