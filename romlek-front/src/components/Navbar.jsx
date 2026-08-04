@@ -42,16 +42,16 @@ function Navbar() {
     setSliderStyle((prev) => ({ ...prev, opacity: 0 }));
   };
 
-  // --- Updated Navigation Design System Classes to support variable fallbacks ---
+  // Navigation Design System Classes
   const navContainerStyle = `
-        w-full backdrop-blur-xl transition-all duration-300 border-b
-        bg-[var(--social-bg)] border-[var(--border)] shadow-[var(--shadow)]
-    `;
+    w-full backdrop-blur-xl transition-all duration-300 border-b
+    bg-[var(--social-bg)] border-[var(--border)] shadow-[var(--shadow)]
+  `;
 
   const menuPillStyle = `
-        relative flex items-center gap-1 p-1.5 rounded-full border
-        bg-[var(--code-bg)] border-[var(--border)]
-    `;
+    relative flex items-center gap-1 p-1.5 rounded-full border
+    bg-[var(--code-bg)] border-[var(--border)]
+  `;
 
   return (
     <div className="w-full sticky top-0 z-50 px-0 sm:px-4 pt-0 sm:pt-2">
@@ -76,10 +76,11 @@ function Navbar() {
           {/* Desktop Navigation Links with Hover Slide */}
           <div className="hidden md:flex md:items-center">
             <ul className={menuPillStyle} onMouseLeave={handleMouseLeave}>
+              {/* Animated Hover Slider */}
               <div
                 className="absolute top-1.5 bottom-1.5 rounded-full pointer-events-none transition-all duration-300 ease-[cubic-bezier(0.25,1,0.5,1)] 
-                                bg-[var(--accent)] 
-                                shadow-[0_0_15px_rgba(53,87,125,0.4)] dark:shadow-[0_0_20px_rgba(53,87,125,0.6)]"
+                           bg-[var(--accent)] 
+                           shadow-[0_0_15px_rgba(53,87,125,0.4)] dark:shadow-[0_0_20px_rgba(53,87,125,0.6)]"
                 style={{
                   left: `${sliderStyle.left}px`,
                   width: `${sliderStyle.width}px`,
@@ -98,8 +99,8 @@ function Navbar() {
                   <Link
                     to={item.to}
                     className="block px-6 py-2 text-sm font-medium rounded-full text-center whitespace-nowrap transition-colors duration-200 
-                                        text-[var(--text)] dark:text-slate-200 
-                                        hover:text-white dark:hover:text-[#ffffff]"
+                               text-[var(--text)] dark:text-slate-200 
+                               hover:text-white dark:hover:text-[#ffffff]"
                   >
                     {item.label}
                   </Link>
@@ -134,10 +135,11 @@ function Navbar() {
           </div>
         </div>
 
+        {/* Mobile Dropdown Menu */}
         {isOpen && (
           <div
             className="absolute top-[88px] left-4 right-4 md:hidden overflow-hidden rounded-2xl border backdrop-blur-2xl transition-all duration-300 shadow-[var(--shadow)] animate-in slide-in-from-top-4 duration-300 ease-out
-                        bg-[var(--nav-bg-mobile)] border-[var(--nav-border-mobile)]"
+                       bg-[var(--nav-bg-mobile)] border-[var(--nav-border-mobile)]"
           >
             <div className="p-4 space-y-1">
               {navItems.map((item) => (
@@ -146,9 +148,9 @@ function Navbar() {
                   to={item.to}
                   onClick={closeMenu}
                   className="block rounded-xl px-4 py-3.5 text-base font-medium transition-all duration-200 
-                                        text-[var(--text)] dark:text-slate-200 
-                                        hover:bg-[var(--accent-bg)] hover:text-[var(--accent)]
-                                        active:scale-[0.99]"
+                             text-[var(--text)] dark:text-slate-200 
+                             hover:bg-[var(--accent-bg)] hover:text-[var(--accent)]
+                             active:scale-[0.99]"
                 >
                   {item.label}
                 </Link>
@@ -156,14 +158,16 @@ function Navbar() {
             </div>
 
             <div className="px-4 pb-4 pt-3 border-t border-[var(--border)] bg-black/5 dark:bg-black/20">
-              <button
-                className="flex w-full items-center justify-center gap-2 rounded-xl px-4 py-3.5 text-sm font-semibold shadow-md active:scale-[0.98] transition-all duration-150
-                                bg-[var(--space-dark)] text-white 
-                                dark:bg-[var(--accent)] dark:text-white"
-              >
-                <CircleUser className="h-5 w-5" />
-                Profile
-              </button>
+              <Link to="/login" onClick={closeMenu}>
+                <button
+                  className="flex w-full items-center justify-center gap-2 rounded-xl px-4 py-3.5 text-sm font-semibold shadow-md active:scale-[0.98] transition-all duration-150
+                             bg-[var(--space-dark)] text-white 
+                             dark:bg-[var(--accent)] dark:text-white"
+                >
+                  <CircleUser className="h-5 w-5" />
+                  Profile / Login
+                </button>
+              </Link>
             </div>
           </div>
         )}

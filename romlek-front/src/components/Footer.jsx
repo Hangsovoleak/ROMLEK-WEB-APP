@@ -1,71 +1,157 @@
-import Romlek from "../assets/RomlekSticker.png";
+import { useState } from "react";
+import { Link } from "react-router-dom";
+
+const quickLinks = [
+  {
+    label: "Home",
+    path: "/",
+  },
+  {
+    label: "Products",
+    path: "/products",
+  },
+  {
+    label: "Events",
+    path: "/events",
+  },
+  {
+    label: "Contact",
+    path: "/contents",
+  },
+  {
+    label: "Privacy",
+    path: "/privacy",
+  },
+];
+
+const socialLinks = [
+  {
+    label: "FB",
+    name: "Facebook",
+    href: "https://facebook.com",
+  },
+  {
+    label: "TW",
+    name: "Twitter",
+    href: "https://twitter.com",
+  },
+  {
+    label: "LI",
+    name: "LinkedIn",
+    href: "https://linkedin.com",
+  },
+];
 
 export default function Footer() {
+  const [email, setEmail] = useState("");
+  const [message, setMessage] = useState("");
+
+  const handleSubscribe = (event) => {
+    event.preventDefault();
+
+    if (!email.trim()) {
+      setMessage("Please enter your email.");
+      return;
+    }
+
+    setMessage("Thank you for subscribing.");
+    setEmail("");
+  };
+
   return (
-    <footer className="bg-[#0d0d1a] text-white">
-      {/* Main footer content */}
-      <div className="max-w-6xl mx-auto px-6 py-12 grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-4 lg:gap-10 items-start">
-        {/* Column 1: Brand */}
-        <div className="flex flex-col gap-4 text-center lg:text-left">
-          <img
-            src={Romlek}
-            alt="Romlek"
-            className="h-20 w-20 sm:h-32 sm:w-32 lg:h-40 lg:w-40 object-contain mx-auto lg:mx-0"
-          />
-          <p className="text-sm text-gray-400 leading-relaxed max-w-[260px] sm:max-w-[220px] mx-auto lg:mx-0">
-            ជាគេហទំព៍រដែលជួយផ្សបផ្សាយការចែករំលែកដល់មនុស្សដែលកំពុងត្រូវការរបស់ប្រើប្រាស់.
+    <footer className="border-t-[3px] border-[#8c52ff] bg-[#34469b] text-white">
+      <div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 px-6 py-14 sm:px-8 md:grid-cols-2 lg:grid-cols-[1.3fr_0.7fr_1fr] lg:gap-16 lg:px-12 lg:py-16">
+        {/* Brand */}
+        <div>
+          <Link to="/" aria-label="Go to homepage" className="inline-flex">
+            <img
+              src="/src/assets/RomlekSticker.png"
+              alt="Romlek logo"
+              className="h-auto w-[110px] object-contain"
+            />
+          </Link>
+
+          <p className="mt-8 max-w-sm text-[16px] leading-7 text-white/90">
+            We are an online donation and sharing platform dedicated to bringing
+            communities closer together through reusable products and support.
           </p>
-          {/* Social icons */}
-          <div className="flex gap-3 mt-2 justify-center lg:justify-start">
-            {["f", "t", "w", "p"].map((icon, i) => (
+
+          <div className="mt-9 flex items-center gap-10">
+            {socialLinks.map((social) => (
               <a
-                key={i}
-                href="#"
-                className="h-9 w-9 rounded-full border border-gray-600 flex items-center justify-center text-xs font-bold text-gray-300 hover:bg-white hover:text-[#0d0d1a] transition-colors"
+                key={social.name}
+                href={social.href}
+                target="_blank"
+                rel="noreferrer"
+                aria-label={social.name}
+                className="text-[17px] font-bold text-white transition hover:text-[#a8d8fb]"
               >
-                {icon.toUpperCase()}
+                {social.label}
               </a>
             ))}
           </div>
         </div>
 
-        {/* Column 2: Quick Links */}
-        <div className="flex flex-col gap-3 text-center lg:text-left">
-          <p className="font-bold text-white text-sm uppercase tracking-wider mb-1 mt-16">
-            តំណភ្ជាប់
-          </p>
-          <div className="h-0.5 w-8 bg-red-500 mb-2 mx-auto lg:mx-0" />
-          {["ទំព័រដើម", "អំំពីយើង", "ទំនាក់ទំនង", "ឯកជនភាព"].map((link) => (
-            <a
-              key={link}
-              href="#"
-              className="text-sm text-gray-400 hover:text-white transition-colors"
-            >
-              {link}
-            </a>
-          ))}
+        {/* Quick links */}
+        <div>
+          <h2 className="text-[20px] font-semibold">Quick Link&apos;s</h2>
+
+          <nav
+            aria-label="Footer navigation"
+            className="mt-6 flex flex-col gap-3"
+          >
+            {quickLinks.map((link) => (
+              <Link
+                key={link.label}
+                to={link.path}
+                className="w-fit text-[16px] text-white/90 transition hover:translate-x-1 hover:text-white"
+              >
+                {link.label}
+              </Link>
+            ))}
+          </nav>
         </div>
 
-        {/* Column 3: Newsletter */}
-        <div className="flex flex-col gap-3 text-center lg:text-left">
-          <p className="font-bold text-white text-sm uppercase tracking-wider mb-1 mt-16">
-            តាមដានជាមួយយើង
+        {/* Subscribe */}
+        <div>
+          <h2 className="text-[20px] font-semibold">For Every Update&apos;s</h2>
+
+          <form onSubmit={handleSubscribe} className="mt-7">
+            <div className="flex overflow-hidden rounded-[7px] border border-white bg-transparent">
+              <label htmlFor="footer-email" className="sr-only">
+                Email address
+              </label>
+
+              <input
+                id="footer-email"
+                type="email"
+                value={email}
+                onChange={(event) => {
+                  setEmail(event.target.value);
+                  setMessage("");
+                }}
+                placeholder="Enter Email..."
+                className="min-w-0 flex-1 bg-transparent px-4 py-3 text-[16px] text-white outline-none placeholder:text-white/60"
+              />
+
+              <button
+                type="submit"
+                className="shrink-0 bg-white px-5 py-3 text-[14px] font-bold text-[#111936] transition hover:bg-[#eef1ff] sm:px-6"
+              >
+                SUBSCRIBE
+              </button>
+            </div>
+
+            {message && (
+              <p role="status" className="mt-3 text-[16px] text-white/80">
+                {message}
+              </p>
+            )}
+          </form>
+
+          <p className="mt-24 text-[16px] text-white/90 lg:mt-28">
+            © {new Date().getFullYear()} All rights reserved
           </p>
-          <div className="h-0.5 w-8 bg-red-500 mb-2 mx-auto lg:mx-0" />
-          <p className="text-sm text-gray-400 leading-relaxed max-w-[280px] sm:max-w-none mx-auto lg:mx-0">
-            ជាវដើម្បីទទួលបានការធ្វើបច្ចុប្បន្នភាពមុនគេ
-          </p>
-          <div className="flex items-center border border-gray-600 rounded-sm overflow-hidden mt-2 w-full max-w-xs sm:max-w-sm mx-auto lg:mx-0">
-            <span className="pl-3 text-gray-400 text-sm">✉</span>
-            <input
-              type="email"
-              placeholder="បញ្ចូលអុីមែលអ្នក"
-              className="flex-1 min-w-0 bg-transparent text-sm text-white placeholder-gray-500 px-3 py-2 outline-none"
-            />
-            <button className="px-3 py-2 text-gray-300 hover:text-white hover:bg-gray-700 transition-colors text-sm shrink-0">
-              →
-            </button>
-          </div>
         </div>
       </div>
     </footer>
