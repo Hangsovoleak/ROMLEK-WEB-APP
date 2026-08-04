@@ -1,8 +1,9 @@
-import PurposeSection from "../components/Purposesection";
-import MissionSection from "../components/MissionSection";
-import ObjectiveCard from "../components/ObjectiveCard";
-import AboutUsHero from "../components/AboutUsHero";
-import TeamSection from "../components/TeamSection"
+import PurposeSection from "../components/aboutUs/Purposesection";
+import MissionSection from "../components/aboutUs/MissionSection";
+import ObjectiveCard from "../components/aboutUs/ObjectiveCard";
+import AboutUsHero from "../components/aboutUs/AboutUsHero";
+import TeamSection from "../components/aboutUs/TeamSection"
+import MissionAndPurposeSection from "../components/aboutUs/MissionAndPurposeSection";
 
 export default function About() {
   return (
@@ -13,8 +14,9 @@ export default function About() {
       }}
     >
       <AboutUsHero />
-      <PurposeSection />
-      <MissionSection />
+      <MissionAndPurposeSection/>
+      {/* <PurposeSection />
+      <MissionSection /> */}
       <ObjectiveCard />
       <TeamSection />
     </div>
