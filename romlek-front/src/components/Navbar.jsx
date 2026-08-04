@@ -18,10 +18,11 @@ function Navbar() {
   const closeMenu = () => setIsOpen(false);
 
   const navItems = [
-    { to: "/about", label: "ទំព័រដើម" },
+    { to: "/", label: "ទំព័រដើម" },
     { to: "/products", label: "សម្ភារៈ" },
     { to: "/contact", label: "ទំនាក់ទំនង" },
-    { to: "/contents", label: "អំពី រំលែក" },
+    // { to: "/contents", label: "អំពីរំលែក" },
+    { to: "/about", label: "អំពីរំលែក " },
   ];
 
   const itemRefs = useRef([]);
