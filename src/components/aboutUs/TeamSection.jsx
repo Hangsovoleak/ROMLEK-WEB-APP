@@ -2,31 +2,39 @@ import React from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faPaperPlane } from "@fortawesome/free-solid-svg-icons";
 import { faGithub } from "@fortawesome/free-brands-svg-icons";
+import lyta from "../../assets/lyta.jpg";
+import narea from "../../assets/narea.jpg";
+import soriya from "../../assets/soriya.jpg";
 
 const members = [
   {
     name: "រ៉ន ហង្សសុវល័ក្ខ",
     role: "Developer",
-    photo: "https://i.pinimg.com/736x/17/56/f5/1756f5f463948571e94d022212f03b6e.jpg",
-    description: "Backend specialist focused on scalable cloud architecture and database performance."
+    photo:
+      "https://i.pinimg.com/736x/17/56/f5/1756f5f463948571e94d022212f03b6e.jpg",
+    description:
+      "Frontend specialist focused on responsive design, modern UI, and smooth user experience.",
   },
   {
     name: "ម៉ុន ណារា",
     role: "Developer",
-    photo: "https://i.pinimg.com/736x/c1/4a/7a/c14a7a952a63c8f721cf4d199e80979c.jpg",
-    description: "Backend specialist focused on scalable cloud architecture and database performance."
+    photo: [narea],
+    description:
+      "Frontend specialist focused on responsive design, modern UI, and smooth user experience.",
   },
   {
     name: "ភឿន សូលីតា",
     role: "Developer",
-    photo: "https://i.pinimg.com/736x/43/96/07/4396073e1cb438c94c986d705b33f92a.jpg",
-    description: "Backend specialist focused on scalable cloud architecture and database performance."
+    photo: [lyta],
+    description:
+      "Frontend specialist focused on responsive design, modern UI, and smooth user experience.",
   },
   {
     name: "យីន សុរិយា",
     role: "Developer",
-    photo: "https://i.pinimg.com/1200x/35/3d/dc/353ddc2f2e2f29d7075ba5e672d6cfdf.jpg",
-    description: "Backend specialist focused on scalable cloud architecture and database performance."
+    photo: [soriya],
+    description:
+      "Frontend specialist focused on responsive design, modern UI, and smooth user experience.",
   },
 ];
 

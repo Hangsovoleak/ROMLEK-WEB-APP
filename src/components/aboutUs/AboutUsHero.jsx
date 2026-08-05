@@ -55,7 +55,7 @@ export default function AboutUsHero({
 
             {/* Description */}
             <p
-              className="text-[var(--text-muted)] dark:text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl"
+              className="text-black dark:text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl"
               style={khmerFontClass}
             >
               {subtitle}
@@ -96,8 +96,12 @@ export default function AboutUsHero({
             <div className="absolute w-[200px] h-[200px] sm:w-[240px] sm:h-[240px] rounded-full border border-[var(--border)] pointer-events-none" />
 
             {/* Central Main Visual / Illustration Container */}
-            <div className="relative z-10 w-48 h-48 sm:w-56 sm:h-56 bg-gradient-to-tr from-blue-600 to-indigo-400 rounded-3xl shadow-[var(--shadow)] flex items-center justify-center transform -rotate-3 hover:rotate-0 transition-transform duration-300">
-              <BookOpen className="w-24 h-24 text-white drop-shadow-md" />
+            <div className="relative z-10 w-48 h-48 sm:w-56 sm:h-56 bg-gradient-to-tr from-blue-600 to-indigo-400 rounded-3xl shadow-[var(--shadow)] flex items-center justify-center transform -rotate-3 hover:rotate-0 transition-transform duration-300 overflow-hidden">
+              <img
+                src={aboutHero}
+                alt="Children sharing books and learning together"
+                className="w-full h-full object-cover"
+              />
             </div>
 
             {/* Floating Node 1: Top Right */}
@@ -155,7 +159,10 @@ export default function AboutUsHero({
         </div>
 
         {/* Bottom Social Proof / Partner Strip */}
-        <div className="mt-14 pt-8 border-t border-[var(--border)] flex flex-col md:flex-row items-center justify-between gap-6">
+        <div
+          className="mt-14 pt-8 border-t border-[var(--border)] flex flex-col md:flex-row items-center justify-between gap-6"
+          style={khmerFontClass}
+        >
           <p
             className="text-xs md:text-sm font-semibold text-[var(--text-muted)] dark:text-slate-400"
             style={khmerFontClass}
